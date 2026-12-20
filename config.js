@@ -26,10 +26,9 @@ window.SITE_CONFIG = {
     title: "UGC Estudio — Videos publicitarios UGC con inteligencia artificial",
     description: "Creamos videos publicitarios estilo UGC con inteligencia artificial para tu negocio: anuncios verticales con presentadores virtuales y edición profesional. Planes desde $15.000 CLP.",
     locale: "es_CL",
-    // Opcional: URL pública del sitio cuando lo publiques, con barra final.
-    // Ejemplo: "https://tu-usuario.github.io/tu-repositorio/"
-    // Si la completas, el sitio genera la etiqueta canonical y la URL absoluta de la imagen social.
-    siteUrl: ""
+    // URL pública del sitio, con barra final. Si usas dominio propio, cámbiala aquí.
+    // Con este valor el sitio genera la etiqueta canonical, og:url y la URL absoluta de la imagen social.
+    siteUrl: "https://jorgevalencia22.github.io/Portafolio-UGC/"
   },
 
   /* ---------- WhatsApp ---------- */

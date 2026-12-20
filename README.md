@@ -55,7 +55,7 @@ seo: {
   title: "...",          // título de la pestaña y de Google
   description: "...",    // meta descripción
   locale: "es_CL",
-  siteUrl: ""            // opcional: URL pública cuando publiques (ver sección 5)
+  siteUrl: "https://jorgevalencia22.github.io/Portafolio-UGC/" // URL pública, con barra final (ver sección 5)
 },
 
 whatsapp: {
@@ -172,6 +172,8 @@ Portafolio/
 
 ## 5. Publicar gratis en GitHub Pages
 
+> **Estado actual:** el sitio ya está publicado en **https://jorgevalencia22.github.io/Portafolio-UGC/** desde el repositorio **https://github.com/JorgeValencia22/Portafolio-UGC** (rama `main`, carpeta raíz). Para actualizarlo, haz tus cambios en esta carpeta y ejecuta `git add -A`, `git commit -m "..."` y `git push`; GitHub Pages vuelve a publicar solo en 1–2 minutos.
+
 1. Crea un repositorio en GitHub (por ejemplo `portafolio-ugc`). Puede ser público o privado (Pages también funciona en repos privados con cuenta gratuita).
 2. Sube **el contenido de esta carpeta** (no la carpeta contenedora) a la rama `main`. Con Git:
 
@@ -188,10 +190,10 @@ Portafolio/
 
 3. En el repositorio, entra a **Settings → Pages**. En *Build and deployment* elige **Source: Deploy from a branch**, rama **main** y carpeta **/ (root)**. Guarda.
 4. Espera 1–2 minutos. Tu sitio quedará en `https://TU-USUARIO.github.io/TU-REPOSITORIO/`.
-5. **Recomendado después de publicar**:
-   - En `config.js`, escribe la URL en `seo.siteUrl` (con barra final). Con eso se genera la etiqueta `canonical`, `og:url` y las URLs absolutas de la imagen social.
-   - En `index.html`, reemplaza las dos apariciones de `assets/og-image.png` en `og:image` y `twitter:image` por la URL absoluta (`https://TU-USUARIO.github.io/TU-REPOSITORIO/assets/og-image.png`). Las redes sociales leen esas etiquetas sin ejecutar JavaScript, por lo que necesitan la URL completa para mostrar la vista previa.
-   - Si algún día cambias de dominio, repite estos dos pasos.
+5. **URL pública y vista previa en redes**: ya está configurado para el repositorio actual.
+   - En `config.js`, `seo.siteUrl` tiene `https://jorgevalencia22.github.io/Portafolio-UGC/`. Con ese valor el sitio genera la etiqueta `canonical`, `og:url` y la URL absoluta de la imagen social.
+   - En `index.html`, `og:image`, `og:url` y `twitter:image` ya usan la URL absoluta `https://jorgevalencia22.github.io/Portafolio-UGC/assets/og-image.png` (las redes sociales leen esas etiquetas sin ejecutar JavaScript, por lo que necesitan la URL completa).
+   - Si cambias de usuario, de repositorio o de dominio, actualiza `seo.siteUrl` en `config.js` y esas tres etiquetas en `index.html`.
 6. **Dominio propio (opcional)**: en *Settings → Pages → Custom domain* agrega tu dominio y crea el registro DNS que indique GitHub. Con dominio propio, la raíz del sitio es `/` y `siteUrl` sería `https://tudominio.cl/`.
 
 Notas sobre GitHub Pages:
@@ -210,7 +212,7 @@ Notas sobre GitHub Pages:
 - [ ] Precios, nombres y características de los planes están vigentes.
 - [ ] Completaste las respuestas marcadas con `TODO` (plazo de entrega y modificaciones incluidas).
 - [ ] Revisaste el sitio en tu celular: menú, filtros, videos y botón de WhatsApp.
-- [ ] Completaste `seo.siteUrl` y las URLs absolutas de `og:image` / `twitter:image` en `index.html`.
+- [ ] Si usas dominio propio o cambias de repositorio, actualizaste `seo.siteUrl` en `config.js` y `og:url`, `og:image` y `twitter:image` en `index.html` (hoy apuntan a `https://jorgevalencia22.github.io/Portafolio-UGC/`).
 
 ---
 
