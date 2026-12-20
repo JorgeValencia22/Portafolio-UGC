@@ -1,0 +1,8 @@
+# UGC Estudio — robots.txt
+# Permite indexar todo el sitio. Si más adelante agregas un sitemap,
+# descomenta la última línea y reemplaza la URL por la de tu dominio.
+
+User-agent: *
+Allow: /
+
+# Sitemap: https://tu-usuario.github.io/tu-repositorio/sitemap.xml

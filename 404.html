@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página no encontrada — UGC Estudio</title>
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#0C0C0D">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='17' fill='%230C0C0D'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23FF4A1A'/%3E%3Cpath d='M27.5 23.5 38.5 32l-11 8.5z' fill='%230C0C0D'/%3E%3C/svg%3E">
+  <style>
+    /* Página 404 autocontenida: no depende de otros archivos del sitio */
+    @font-face {
+      font-family: "Instrument Sans";
+      src: url("assets/fonts/InstrumentSans-Variable.woff2") format("woff2");
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Instrument Serif";
+      src: url("assets/fonts/InstrumentSerif-Italic.woff2") format("woff2");
+      font-weight: 400;
+      font-style: italic;
+      font-display: swap;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      background: #0C0C0D;
+      color: #F0F0EB;
+      font-family: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 1360px;
+      margin-inline: auto;
+      padding: 28px clamp(20px, 4.4vw, 56px) 40px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5px;
+      font-size: 1.2rem;
+      font-weight: 600;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      color: #F0F0EB;
+      text-decoration: none;
+    }
+    .brand i { width: 7px; height: 7px; border-radius: 50%; background: #FF4A1A; }
+    .code {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #9E9E97;
+    }
+    .main {
+      margin-block: auto;
+      padding-block: clamp(48px, 9vh, 110px);
+      max-width: 920px;
+    }
+    .num {
+      display: block;
+      font-family: "Instrument Serif", "Iowan Old Style", Georgia, "Times New Roman", serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(6.2rem, 24vw, 17rem);
+      line-height: 0.82;
+      letter-spacing: -0.03em;
+      color: #FF4A1A;
+    }
+    h1 {
+      margin-top: clamp(20px, 3vw, 34px);
+      font-size: clamp(2rem, 5.2vw, 4.4rem);
+      font-weight: 550;
+      letter-spacing: -0.045em;
+      line-height: 0.98;
+      text-wrap: balance;
+    }
+    .lead {
+      margin-top: 18px;
+      max-width: 44ch;
+      font-size: clamp(1rem, 0.4vw + 0.92rem, 1.14rem);
+      line-height: 1.6;
+      color: #C9C9C3;
+    }
+    .actions { margin-top: clamp(26px, 3vw, 38px); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 56px;
+      padding-inline: 30px;
+      border-radius: 999px;
+      background: #FF4A1A;
+      color: #140600;
+      font-size: 1rem;
+      font-weight: 550;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+      transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+    }
+    .btn:hover { background: #F0F0EB; color: #0C0C0D; }
+    .btn:active { transform: scale(0.98); }
+    a:focus-visible { outline: 2px solid #FF4A1A; outline-offset: 4px; border-radius: 999px; }
+    .foot { font-size: 0.82rem; color: #9E9E97; }
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="./" id="home" aria-label="Volver al inicio">UGC Estudio<i aria-hidden="true"></i></a>
+      <span class="code">Error 404</span>
+    </div>
+
+    <main class="main">
+      <span class="num" aria-hidden="true">404.</span>
+      <h1>Esta página no existe.</h1>
+      <p class="lead">Puede que el enlace haya cambiado o que la dirección esté mal escrita. Vuelve al inicio para ver el portafolio, los servicios y los precios.</p>
+      <div class="actions">
+        <a class="btn" href="./" id="home-btn">Volver al inicio</a>
+      </div>
+    </main>
+
+    <p class="foot">Videos publicitarios estilo UGC creados con inteligencia artificial.</p>
+  </div>
+
+  <script>
+    // Calcula la ruta de inicio: funciona en la raíz de un dominio, en GitHub Pages
+    // (usuario.github.io/repositorio/) y al abrir el archivo en local.
+    (function () {
+      var links = [document.getElementById('home'), document.getElementById('home-btn')];
+      function set(href) { links.forEach(function (a) { if (a) a.setAttribute('href', href); }); }
+      if (location.protocol === 'file:') { set('index.html'); return; }
+
+      var segments = location.pathname.split('/').filter(Boolean);
+      var candidates = [];
+      if (segments.length && /\.github\.io$/i.test(location.hostname)) {
+        candidates.push('/' + segments[0] + '/');
+      }
+      candidates.push('/');
+
+      (function tryNext(i) {
+        if (i >= candidates.length) return;
+        fetch(candidates[i], { method: 'HEAD', cache: 'no-store' })
+          .then(function (res) { if (res.ok) set(candidates[i]); else tryNext(i + 1); })
+          .catch(function () { tryNext(i + 1); });
+      })(0);
+    })();
+  </script>
+</body>
+</html>
